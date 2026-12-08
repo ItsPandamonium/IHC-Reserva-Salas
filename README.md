@@ -2,7 +2,7 @@
 
 Diseño de una plataforma web para la reserva de salas de reuniones, aplicando principios de Interacción Humano-Computador. Proyecto académico - Unidad 2, asignatura Interacción Humano Computador (eINGT1022-01).
 
-**Integrantes:** Yessenia González, Renato Messina, Diego Vásquez.
+**Integrantes:** Yessenia González, Renato Messina, Diego Vásquez, Daniel.
 
 ## Estructura del repositorio
 
@@ -13,6 +13,7 @@ Diseño de una plataforma web para la reserva de salas de reuniones, aplicando p
 | `03-Propuesta-Visual` | Figura 3, propuesta visual de la interfaz principal (Figma). |
 | `04-Prototipo` | Figura 4, prototipo de media fidelidad y enlace navegable. |
 | `05-Registro-de-Avances` | Etapas, decisiones de diseño y acuerdos del equipo. |
+| `06-Evaluacion-Unidad3` | Planificación de pruebas, evaluación heurística, métricas de usabilidad, accesibilidad y propuestas de rediseño. |
 
 ## Resumen del proceso de diseño
 
