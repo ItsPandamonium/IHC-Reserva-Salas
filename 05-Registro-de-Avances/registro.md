@@ -57,7 +57,7 @@ Diseño de una plataforma web para la reserva de salas de reuniones.
 
 | Integrante | Aportes principales |
 |---|---|
-| Yessenia González | Informe inicial de la Unidad 3: planificación, metodología e instrumentos de registro. Estructura de la carpeta de evaluación en el repositorio. |
+| Yessenia González | Elaboración de la estructura y base inicial del informe de la Unidad 3: planificación, metodología e instrumentos de registro. Estructura de la carpeta de evaluación en el repositorio. |
 | Renato Messina | Distribución de tareas, sesión con la participante P-01, análisis cualitativo y cuantitativo, matriz de priorización, propuesta de rediseño (versión 2), integración del informe final y evidencias en el repositorio. |
 | Diego Vásquez | Evaluación heurística (H-01 a H-12) y de accesibilidad (A-01 a A-04) con sus capturas, sesión con la participante P-02 y documentación en el repositorio. |
 | Daniel Troncoso | Sesiones con participantes (P-03 y una sesión excluida), registro de tiempos, SEQ y fotografías de evidencia. |
