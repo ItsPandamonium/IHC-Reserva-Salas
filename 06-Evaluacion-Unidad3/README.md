@@ -1,25 +1,24 @@
 # Unidad 3 - Evaluación de usabilidad y accesibilidad
 
-Esta carpeta contiene la documentación correspondiente a la Unidad 3 de la asignatura Interacción Humano-Computador.
+Evaluación del prototipo de reserva de salas de reuniones desarrollado en la Unidad 2 (asignatura Interacción Humano-Computador, eINGT1022-01). Prototipo evaluado: `../04-Prototipo/`.
 
-El trabajo continúa con la plataforma web de reserva de salas de reuniones desarrollada durante la Unidad 2.
+## Contenido y estado
 
-## Contenido
+| Carpeta | Contenido | Estado |
+|---|---|---|
+| `01-Planificacion/` | Objetivo, participantes, tarea y método | Pendiente |
+| `02-Evaluacion-Heuristica/` | Tabla 4 (H-01 a H-12) y capturas con severidad | Listo (H-01 verificado en Figma) |
+| `03-Prueba-Usabilidad/` | Bitácora de hallazgos y evidencia de las sesiones | Pendiente |
+| `04-Metricas/` | Tasa de éxito, tiempo y SEQ | Pendiente |
+| `05-Accesibilidad/` | Tabla 10: contraste (WCAG 2.2) y teclado | Listo (incluye capturas de teclado A-03 y A-04) |
+| `06-Priorizacion-y-Rediseno/` | Matriz de priorización y propuestas | Pendiente |
+| `07-Informe/` | Informe final en PDF | Pendiente |
 
-- Informe de evaluación integral.
-- Evaluación heurística basada en las diez heurísticas de Nielsen.
-- Registros de pruebas de usabilidad con usuarios.
-- Métricas de desempeño y experiencia de usuario.
-- Evaluación de accesibilidad.
-- Análisis y priorización de hallazgos.
-- Propuestas de rediseño e iteración del prototipo.
+## Cómo se realizó
 
-## Estado del proyecto
+- Evaluación heurística: diez heurísticas de Nielsen (1994), severidad 0 a 4.
+- Accesibilidad: contraste de colores y navegación por teclado, con criterios WCAG 2.2 nivel AA.
 
-La evaluación se encuentra en desarrollo. El informe inicial establece la metodología, los criterios de evaluación y los instrumentos de registro.
+## Autoría
 
-Los resultados y las evidencias se incorporan conforme avanza el trabajo del equipo.
-
-## Prototipo
-
-El prototipo navegable se encuentra disponible en la carpeta `04-Prototipo` de este repositorio.
+El historial de commits identifica el aporte de cada integrante.
